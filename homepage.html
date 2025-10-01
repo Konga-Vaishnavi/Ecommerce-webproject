@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Homa Page</title>
+        <meta name="viewport" content="width=100% initialscale = 1.0">
+        <style>
+            .home
+            {
+                display: flex;
+                flex-wrap: wrap;
+
+                background-color: gainsboro;
+             margin: 50, 50, 50, 50px;
+             padding-bottom: 30px;
+              align-content: center;  
+             border: 1px solid black;
+             font-family: 'Times New Roman', Times, serif;
+             
+            }
+            input[type=search]
+            {
+                margin-left: 520px;
+                width: 400px;
+                height: 28px;
+                border-radius: 8px;
+            }
+            input[type=submit]
+            {
+                height: 20px;
+            }
+            .container
+            {   margin-top: 30px;
+                margin-bottom: 30px;
+                margin-left: 30px;
+                margin-right: 30px;
+                padding-left: 50px;
+                padding-top: 50px;
+                padding-right: 50px; 
+                border-radius: 20px;
+                border: 1px none rgb(242, 229, 240);
+                background-color:snow;
+                align-content: center;
+                display: flex;
+                flex-wrap: wrap;
+                flex: 1, 1, 250px;
+                display: grid; 
+                grid-template-columns: repeat(4, 1fr);
+                grid-template-rows: auto auto;
+            }
+            .image
+            {
+                margin-top: 20px;
+                width: 150px;
+                height: 200px;
+                padding: 10, 10, 10, 10px;
+            }
+            .button
+            {
+                border-radius: 10px;
+                margin: 10px;
+            }
+            .features
+            {
+                background-color: rgb(92, 92, 209); 
+                width: 100px;
+                 height: 25px; 
+                color: white;
+                
+            }
+            .features:hover
+            {
+                background-color: rgb(39, 176, 222);
+                cursor: pointer;
+            }
+            #products
+            {
+                height: 360px;
+            }
+            #home{
+               background-color: gray ; 
+               color: black;  
+               font-size: 20px;
+              align-content: center;
+            }
+           
+            
+        </style>
+        <script>
+            function List()
+            { var check=document.getElementById("Labels")
+                if(check.style.display == "block")
+                {
+                    check.style.display = "none";
+                }
+            }
+
+        </script>
+    </head>
+    <body>
+        
+    <p id="home" >Home</p>
+        <div class="home">
+
+            <form action="C:\Users\vyshu\OneDrive\Desktop\Ecommerce\settings.html" target="_parent" >
+            <button onclick="" style="width: 40px ; height: 40px ;float: right; margin-top: 3px; margin-right: 3px;"><img src="C:\Users\vyshu\Downloads\threelines.icon.jpeg" style="width: 30px; height: 30px;" > </button>
+           </form>
+
+            <h1 style="padding-left: 690px; padding-top: 60px;"> Shopping </h1>
+
+         <form class="search-bar" action=" " method="get" >
+            <input type="search" placeholder="Search...">
+            <input type="submit" value="search">
+            
+         </form>
+         <div class="container">
+           
+            <button class="button" id="laptop">
+             <div class="laptop" id="products" >
+                <img src="C:\Users\vyshu\Downloads\Lenevo.avif" alt="Lenevo Laptop" class="image">
+                <p> IdeaPad Pro 5 Intel, 40.64cms - Core Ultra 9 (Luna Grey)</p>
+                <p> Price: 43,000</p>
+                <input type="button" value="view" class="features" onclick="window.location.replace('laptop.html')">
+             </div>
+           </button>
+           
+           <button class="button">
+            <div class="Mobile" id="products">
+            <img src="C:\Users\vyshu\Downloads\onepluss.webp" class="image">
+            <p>OnePlus Latest 11R 5G Mobile Phone Navy Blue </p>
+            <p style="padding-top: 12px;"> Price : 8,500</p>
+            <input type="button" value="view" class=" features" onclick="window.location.replace('Mobile.html')">
+            </div>
+           </button>
+           
+           <button class="button">
+            <div class="Bluetooth" id="products">
+            <img src="C:\Users\vyshu\Downloads\Bluethoth.jpg" class="image" >
+            <p>Bluetooth Speakers 100W  </p>
+            <p style="padding-top: 12px;"> Price : 15,058</p>
+            <input type="button" value="view" class=" features"onclick="window.location.href='bluetooth.html'">
+            </div>
+           </button>
+           
+           <button class="button">
+           <div class="Watches" id="products">
+            <img src="C:\Users\vyshu\Downloads\watchesmen.jpg" class="image" >
+            <p>BENYAR Watch for Men</p>
+            <p style="padding-top: 12px;"> Price : 3,000</p>
+            <input type="button" value="view" class=" features" onclick="window.location.href='watch.html'">
+            </div>
+           </button>
+           
+           <button class="button">
+           <div class="headphones" id="products">
+            <img src="C:\Users\vyshu\Downloads\headphones.jpg" class="image" >
+            <p>Noise Cancelling Headphones</p>
+            <p style="padding-top: 12px;"> Price : 1,250</p>
+            <input type="button" value="view" class=" features" onclick="window.location.href='headphone.html'">
+            </div>
+           </button>
+
+            <button class="button">
+           <div class="hairdrier" id="products">
+            <img src="C:\Users\vyshu\Downloads\hairdrier.jpg" class="image" >
+            <p>Hair Dryer with Diffuser</p>
+            <p style="padding-top: 12px;"> Price : 2,050</p>
+            <input type="button" value="view" class=" features" onclick="window.location.href='hairdrier.html'">
+            </div>
+           </button>
+
+           <button class="button">
+           <div class="Camera" id="products">
+            <img src="C:\Users\vyshu\Downloads\camera.jpg" class="image" >
+            <p>Camera</p>
+            <p style="padding-top: 12px;"> Price : 1000</p>
+            <input type="button" value="view" class=" features" onclick="window.location.href='camera.html'">
+            </div>
+           </button>
+
+           <button class="button">
+           <div class="Grinder" id="products">
+            <img src="C:\Users\vyshu\Downloads\grinderrr.jpg" class="image" >
+            <p>EconoHome Mixer</p>
+            <p style="padding-top: 12px;"> Price : 2,250</p>
+            <input type="button" value="view" class=" features" onclick="window.location.href='grinder.html'">
+            </div>
+           </button>
+           
+           <button class="button">
+           <div class="Oven" id="products">
+            <img src="C:\Users\vyshu\Downloads\Oven.jpg" class="image" >
+            <p>Oven </p>
+            <p style="padding-top: 12px;"> Price : 1,750</p>
+            <input type="button" value="view" class=" features">
+            </div>
+           </button>
+
+           <button class="button">
+           <div class="Powerbank" id="products">
+            <img src="C:\Users\vyshu\Downloads\powerbank.jpeg" class="image" >
+            <p>Portable Power Bank</p>
+            <p style="padding-top: 12px;"> Price :500</p>
+            <input type="button" value="view" class=" features">
+            </div>
+           </button>
+           
+           <button class="button">
+           <div class="Mouse" id="products">
+            <img src="C:\Users\vyshu\Downloads\MouseLogitech.jpg" class="image" >
+            <p>Mouse Logitech B100 USB</p>
+            <p style="padding-top: 12px;"> Price :750</p>
+            <input type="button" value="view" class=" features">
+            </div>
+           </button>
+
+           
+           
+
+        </div>
+    </div>
+    
+    </body>
+</html>

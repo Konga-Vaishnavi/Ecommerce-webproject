@@ -1,0 +1,85 @@
+
+.main
+ {
+    display: flex;
+    flex-direction: row;
+    padding: 0px;
+    border: 1px solid black;
+    margin: 30px;
+    
+}
+
+.image
+{
+    padding-left: 100px;
+    width: 400px;
+    height: 700px;
+}
+.description
+{
+    padding-top: 70px;
+    font-weight: bold;
+    font-size: 30px;
+}
+.imgcontainer
+{
+    width: 40%;
+
+}
+.contentcontainer
+{
+   
+    padding-right: 100px;
+    width:50%;
+    float: right;
+}
+.pricecontent
+{
+    padding-left: 10px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.discount
+{
+    padding-left: 10px;
+    font-size: 22px;
+}
+.theory
+{
+    padding-left: 10px;
+    font-size: 15px;
+}
+.productid
+{
+    padding-left: 20px;
+}
+.like
+{
+    margin-top: 40px;
+    width: 80px;
+     height: 35px;
+    margin: 30px;
+}
+.cart
+{
+
+   
+   margin-left: 100px;
+   margin-top: 30px;
+    width: 80px;
+    height: 35px;
+    background-color: rgb(9, 85, 9);
+    color: white;
+}
+.likecart
+{
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    margin-right: 40px;
+    
+}
+.span
+{
+    font-size: 15px;
+}

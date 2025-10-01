@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Laptop </title>
+        <link rel=" stylesheet" href="C:\Users\vyshu\OneDrive\Desktop\Ecommerce\productsarragement.css">
+        <style>
+            body
+            {   
+                overflow: hidden; 
+            }
+        </style>
+          
+
+    </head>
+    <body>
+     <div class="main" id="product">
+               <div class="imgcontainer">
+                           <img src="C:\Users\vyshu\Downloads\Bluethoth.jpg" class="image" id="image" >
+                </div> 
+          
+              <div class="contentcontainer" >
+                       <div for ="liked"> <p class="description" id="name"> Youngwolge LFS Portable Bluetooth Speaker, Powerful Sound and Monstrous Bass, 24 Hours of Playtime, with Powerbank</p>
+                               <p class="pricecontent">MRP <del> 18,225</del></p>
+                               <p class="pricecontent" name="price" id="price"> 15,058</p>
+                               <p class="ProductId" id="identification">167329</p>
+                                <p class="discount"> 35% off </p> 
+                                <p class="theory">Incl. Shipping & all Taxes<br>
+                                   
+                               </p>
+                      </div>
+                                 <div class="likecart"> 
+                                      <button  class="like" onclick="wistlist()" >
+                                       <img src="C:\Users\vyshu\Downloads\likee.png" alt="" style="width: 22px; height: 23px; "> 
+                                        </button>
+                                              <script>
+                                                   function wistlist()
+                                                        {
+                                                                 const product = {
+                                                                      id: document.getElementById('identification').innerText,
+                                                                      name: document.getElementById('name').innerText,
+                                                                      price: document.getElementById('price').innerText,
+                                                                      image: document.getElementById('image').src
+                                                                    };
+
+                                                                let wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+                                                                wishlist.push(product);
+                                                                localStorage.setItem('wishlist', JSON.stringify(wishlist));
+                                                                 window.location.href ='wistlist.html';
+                                                        }
+                                
+                                                </script>
+                         
+                                            <button class="cart " onclick="gotocart()">Add to cart</button>
+                                               <script>
+                                                        function gotocart()
+                                                            {
+                                                                const product = {
+                                                                      id: document.getElementById('identification').innerText,
+                                                                      name: document.getElementById('name').innerText,
+                                                                      price: document.getElementById('price').innerText,
+                                                                      image: document.getElementById('image').src
+                                                                    };
+
+                                                                let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                                                                cart.push(product);
+                                                                localStorage.setItem('cart', JSON.stringify(cart));
+                                                                 window.location.replace('cart.html');
+                                                                 
+                                                                 
+                                                             }
+                                               </script>
+                                  </div>
+              </div>
+     </div>
+    </body>
+
+</html>

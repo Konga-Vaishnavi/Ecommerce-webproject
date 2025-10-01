@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+    <head> <title> Settings page</title>   
+<style>
+    body
+    {
+        overflow: hidden;
+    }
+   .main-container
+    {
+        display: flex;
+        flex-direction: row;
+        padding: 10px;
+        
+    }
+ .Listitems
+ {
+width: 100%; 
+height: 40px; 
+color: black;
+font-family: 'Times New Roman', Times, serif;
+ font-size: 20px;
+ display: block;
+ }
+ .profile
+ {
+   margin-top: 70px;
+    width: 60%;
+    padding-top: 90px; 
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-left: 15px; 
+ }
+
+ .image
+ {  
+    /* padding-top: 20px; */
+    padding-left: 380px;
+    width:120px ;
+    height: 120px;
+ }
+
+</style>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const inputs = document.querySelectorAll('input[type="text"]');
+
+        inputs.forEach(input => {
+            input.value = input.id;
+        });
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+    const storedvalues = localStorage.getItem('usersprofile');
+if(storedvalues){
+    const data = JSON.parse(storedvalues);
+      document.getElementById('Fninput').value = data.Fn;
+      document.getElementById('Lninput').value = data.Ln;
+      document.getElementById('Emailinput').value = data.Email;
+      document.getElementById('DOBinput').value = data.DOB;
+      document.getElementById('addressinput').value = data.address;
+
+      const genderInput = document.querySelector(`input[name="gender"][value="${data.gender}"]`);
+      if (genderInput) genderInput.checked = true;
+    }
+});
+  
+ 
+            function gotowistlist()
+            {
+                window.location.replace('wistlist.html');
+            }
+
+            function addtocart()
+            {
+                window.location.replace('cart.html');
+            } 
+       
+</script>
+</head>
+<body>
+    <div class="main-container">
+      <div class=" Listitems" style=" margin-top: 70px; padding-bottom: 500px;width: 40%;padding-top: 90px;border: 1px solid black; border-radius: 5px; "> 
+        
+        <button class="Listitems">
+            <img src="C:\Users\vyshu\Downloads\setrings.jpeg" alt="" style="width: 20px; height: 22px;"> Settings
+        </button>
+         <button class="Listitems" onclick="gotowistlist()" >
+            <img src="C:\Users\vyshu\Downloads\wistlist.webp" alt="" style="width: 22px; height: 23px;">Favorites 
+        </button>
+         <button class="Listitems" onclick="addtocart()" >
+            <img src="C:\Users\vyshu\Downloads\SC.png" alt="" style="width: 22px; height: 23px;">  Cart
+        </button>
+        <button class="Listitems" >
+            <img src="C:\Users\vyshu\Downloads\orders.png" alt="" style="width: 22px; height: 23px;"> My Orders
+        </button>
+       </div>
+    
+    <div class=" profile">
+         <img  src="C:\Users\vyshu\Downloads\profile.png" alt="profile"  class="image"><br>
+         <label style="padding-left: 420px;">Profile</label><br><br>
+         
+         <form action="Profile.html" method="post">
+         <p style="padding-left:270px ;">FIRSTNAME:
+            <span id="Fndisplay"></span>
+           <input type="text" id="Fninput" readonly >
+         </p>
+         <p style="padding-left:270px"readonly >LASTNAME:
+            <span id="Lndisplay"></span>
+        <input type="text" id="Lninput" ></p>
+         <p style="padding-left:270px"readonly>Email
+            :<span id="emaildisplay"></span>
+        <input type="email" id="Emailinput" readonly></p>
+         <p style="padding-left:270px">DATE OF BIRTH:
+            <span id="dobdisplay"></span>
+        <input type="date" id="DOBinput" readonly ></p>
+         <p style="padding-left:270px">Address:
+            <span id="addressdisplay"></span>
+        <input type="text" id="addressinput" readonly></p><br><br>
+         </form>
+         
+         <button onclick=" window.location.href='Profile.html'" style="margin-left: 450px;"> Edit</button>
+          
+        </div>
+    </div>    
+</body>
+</html>

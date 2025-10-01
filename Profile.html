@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>PROFILE</title>
+        <!-- <link  rel="stylesheet" href="Profile.css"> -->
+        <style>
+          body
+{
+   background-image: url(prifilebg.jpg);
+   color: white;
+   overflow: hidden;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+div
+{   
+    margin-left: 500px;
+    margin-right: 550px;
+    border: 1px solid white;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    opacity: 1000px;
+    box-shadow: 4px 4px 10px rgba(230, 225, 225, 0.5);
+    padding-left: 90px;
+    padding-right: 60px;
+    padding-top: 60px;
+    width: 300px;
+    padding-bottom: 40px;
+}
+h1
+{
+    color: black;
+    padding-top: 120px;
+    padding-left: 660px;
+}
+input[type="text"]
+{ 
+    height: 20px;
+    margin-left: 10px;
+    margin-top: 8px;
+ padding-left: 5px;
+  border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius:10px;
+}
+input[type="email"]
+{ 
+    height: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius:10px;
+    margin-top: 8px;
+    margin-left: 10px;
+   padding-left: 5px; 
+}
+input[type="date"]
+{
+    height: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius:10px;
+    margin-top: 8px;
+    margin-left: 10px;
+}
+input[type="radio"]
+{   
+    
+    margin-top: 5px;
+    margin-left: 10px;
+    color: white;
+}
+label
+{
+   margin-top: 0px; 
+}
+input[type="submit"]
+{
+    height: 25px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-top-left-radius: 5px;
+    border-top-right-radius:5px;
+    margin-left: 100px;
+   
+}
+input[type=reset]
+{
+    height: 25px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-top-left-radius: 5px;
+    border-top-right-radius:5px;
+    margin-top: 60px;
+    margin-left: 20px;
+}
+        </style>
+        <script>
+           function saveprofile(){
+           const profiledetails = document.getElementById('profiledetails');
+    profiledetails.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const Fn = document.getElementById('Fn').value;
+      const Ln = document.getElementById('Ln').value;
+      const Email = document.getElementById('Email').value;
+      const DOB = document.getElementById('DOB').value;
+      const gender = document.querySelector('input[name="gender"]:checked').value;
+      const address = document.getElementById('address').value;
+
+      const Formdata = { Fn, Ln, Email, DOB, gender, address };
+      localStorage.setItem('usersprofile', JSON.stringify(Formdata));
+      window.location.href='homepage.html';
+    });
+}
+        </script>
+    </head>
+    <body>
+        <h1>  PROFILE </h1>
+         <div>
+            <form action="C:\Users\vyshu\OneDrive\Desktop\Ecommerce\homepage.html" id="profiledetails" method="get">
+             <label for="Fn">FIRSTNAME:</label>
+             <input type="text" id="Fn" placeholder="First Name" required  autofocus><br>
+              
+             <label for="Ln"> LASTNAME:</label>
+             <input type="text" id="Ln" placeholder="last name" required ><br>
+              
+              <label for="Email">EMAIL:</label> 
+              <input type="email" id="Email" placeholder="@gmail.com" required><br>
+                
+              <label for="DOB"> OF BIRTH:</label>
+              <input type="date" required id="DOB"><br><br>
+                
+              <label for="gender">GENDER:<br>
+              <input type="radio"  name="gender" value="Male" style="color: white; ">Male<br>
+              <input type="radio"  name="gender" value="Female" style="color: white;">Female<br>
+              
+              <label for="address" >Address:</label>
+              <input type="text"   style="height: 50px;" id="address"><br>
+                <input type="reset">
+                <button onclick="saveprofile()"  style="margin-left: 120px; ">Save</button>
+            </form>
+         </div>
+        </body>
+</html>

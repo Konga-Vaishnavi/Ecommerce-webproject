@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .complete
+            {
+                
+                border: 1px solid black;
+                float: left;
+                width: 100%;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: auto auto;
+            }
+            .conttt
+            {
+                
+                margin: 20px;
+                width: 500px;
+                height: 600px;
+                margin-top: 80px;
+                
+                
+            }
+            .image
+            {
+                width: 200px;
+                height: 300px;
+            }
+            .container
+            {
+                margin-left: 40px;
+            }
+            .but
+            {
+                margin-top: 30px;
+                margin-left: 350px;
+                margin-bottom: 30px;
+            }
+        </style>
+    </head>
+    <body style=" overflow: hidden;" >
+        <div class="complete">
+            <h1 style=" margin-top: 20px; margin-left: 650px;"> WISHLIST</h1>
+           <div class="conttt" id="wishlistContainer">
+                   <script>
+                                                      
+                                 document.addEventListener('DOMContentLoaded', () => {
+                                      const wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+                                      const container = document.getElementById('wishlistContainer');
+
+                                      wishlist.forEach((product, index) => {
+                                            const item = document.createElement('div');
+                                            item.style.border = '1px solid black';
+                                            item.style.padding = '10px';
+                                            item.style.marginBottom = '10px';
+
+                                            item.innerHTML = `
+                                                 <div class="container">  <img src="${product.image}" alt="${product.name}" class="image"><br>
+                                                    <strong >ID:</strong> ${product.id}<br>
+                                                       <strong>Name:</strong> ${product.name}<br>
+                                                     <strong>Price:</strong> ${product.price}<br>
+                                                     </div>
+                                                   <button onclick="removeItem(${index})" class="but">Remove</button>
+                                            `;
+                                            container.appendChild(item);
+                                         });
+                                    });
+
+                                    function removeItem(index) {
+                                            let wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+                                            wishlist.splice(index, 1);
+                                            localStorage.setItem('wishlist', JSON.stringify(wishlist));
+                                            location.reload();
+                                               }
+
+                 </script> 
+              </div>
+        </div>
+    </body>
+</html>
